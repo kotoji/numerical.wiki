@@ -1,4 +1,4 @@
-# GMRES法の解説
+# [WIP] GMRES法の解説
 ## 概要
 GMRES 法(Generalized Minimal RESidual method)とは、Krylov 部分空間を用いた連立一次方程式の反復解法の一種であり、  
 m 次連立一次方程式  
